@@ -14,11 +14,9 @@ export const projectsFeatured = {
       years: `Aug 2025 - Present`,
       topic: `Energy Systems`,
       tools: [],
-      links: [
-        {
-          name: `Paper (ECCE 2026, arXiv)`,
-          url: `https://arxiv.org/abs/2609.06621`
-        }
+      links: [],
+      publications: [
+        `A Control Philosophy for Multiplexed Power Converters in Active Distribution Systems`
       ],
       previewImage: `/images/newcastle_university_logo.png`,
       previewFit: `contain`,
@@ -42,15 +40,10 @@ export const projectsFeatured = {
         `MATLAB/Simulink`,
         `C2000 MCUs`
       ],
-      links: [
-        {
-          name: `Paper (JESTPE 2026)`,
-          url: `https://doi.org/10.1109/JESTPE.2026.3692437`
-        },
-        {
-          name: `Paper (ICEM 2026)`,
-          url: `https://doi.org/10.1109/ICEM68283.2026.11757463`
-        }
+      links: [],
+      publications: [
+        `Utilizing Integrated GaN Half Bridges for an Integrated Single-Stage Current-Source Inverter Motor Drive`,
+        `High-Performance Sensorless Control for High-Speed PMSM with Current Source Inverters`
       ],
       previewImage: `/images/high_speed_motor.jpg`,
       previewPosition: `72% 50%`,
@@ -84,6 +77,20 @@ export const projectsFeatured = {
           name: `YouTube`,
           url: `https://www.youtube.com/watch?v=Ct7TuU8m9lY&ab_channel=arronlee33`
         }
+      ],
+      publications: [
+        `Static Armature Shape Optimization for Electromagnetic Launchers Considering Specific Action`,
+        `Scaling Laws for Electromagnetic Launchers Considering Pulse Power Supply Limitations`,
+        `Eddy Brake Reaction at Bus Structures of Medium-Large Caliber Electromagnetic Launchers`,
+        `Scaling Laws for Electromagnetic Launchers Considering an Existing Pulse Power Supply`,
+        `Muzzle Voltage Experiments of the EMFY-3 Launcher`,
+        `Sensitivity Analysis for the Inductance Gradient of EMFY-3 Electromagnetic Launcher`,
+        `A Comparison of Velocity Skin Effect Modeling With 2-D Transient and 3-D Quasi-Transient Finite Element Methods`,
+        `Muzzle Voltage Characteristics of Railguns`,
+        `Electromagnetic Launcher Speed Control with a Multilevel Fast Triggering Time Algorithm (MFTTA)`,
+        `Transient Modeling Techniques for the Analysis of Electromagnetic Launchers`,
+        `A Hybrid Simulation Model for Electromagnetic Launchers Including the Transient Inductance and Electromotive Force`,
+        `Optimization of a Convex Rail Design for Electromagnetic Launchers`
       ],
       previewImage: `/images/electromagnetic_launcher.jpg`,
       icon: LuRocket

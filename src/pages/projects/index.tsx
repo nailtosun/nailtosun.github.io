@@ -14,6 +14,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
 import { ProjectVisual } from "@/components/project-visual";
+import { ProjectPublications } from "@/components/project-publications";
 import { usePageTitle } from "@/hooks/use-pagetitle";
 
 import { projects } from "@/data/projects";
@@ -186,6 +187,10 @@ function ProjectCard({
               </Badge>
             ))}
           </div>
+
+          {project.publications && (
+            <ProjectPublications titles={project.publications} />
+          )}
 
           {project.links.length > 0 && (
             <div className="flex flex-row flex-wrap items-center gap-1.5 mt-auto pt-2">

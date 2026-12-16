@@ -15,6 +15,8 @@ export interface Project {
   topic: string;
   tools: string[];
   links: ProjectLink[];
+  /** Titles of related publications, exactly as in config/publications.yaml. */
+  publications?: string[];
   previewImage: string | null;
   /** CSS object-position for the preview image (e.g. "70% 50%"); defaults to centre. */
   previewPosition?: string;

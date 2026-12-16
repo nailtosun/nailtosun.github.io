@@ -32,11 +32,9 @@ export const projects: ProjectsType = {
       years: `Aug 2025 - Present`,
       topic: `Energy Systems`,
       tools: [],
-      links: [
-        {
-          name: `Paper (ECCE 2026, arXiv)`,
-          url: `https://arxiv.org/abs/2609.06621`
-        }
+      links: [],
+      publications: [
+        `A Control Philosophy for Multiplexed Power Converters in Active Distribution Systems`
       ],
       previewImage: `/images/newcastle_university_logo.png`,
       previewFit: `contain`,
@@ -84,15 +82,10 @@ export const projects: ProjectsType = {
         `MATLAB/Simulink`,
         `C2000 MCUs`
       ],
-      links: [
-        {
-          name: `Paper (JESTPE 2026)`,
-          url: `https://doi.org/10.1109/JESTPE.2026.3692437`
-        },
-        {
-          name: `Paper (ICEM 2026)`,
-          url: `https://doi.org/10.1109/ICEM68283.2026.11757463`
-        }
+      links: [],
+      publications: [
+        `Utilizing Integrated GaN Half Bridges for an Integrated Single-Stage Current-Source Inverter Motor Drive`,
+        `High-Performance Sensorless Control for High-Speed PMSM with Current Source Inverters`
       ],
       previewImage: `/images/high_speed_motor.jpg`,
       previewPosition: `72% 50%`,
@@ -101,9 +94,9 @@ export const projects: ProjectsType = {
     },
     {
       id: `hydro-refurbishment`,
-      title: `Refurbishment of a 70+ Year Old Hydroelectric Power Plant`,
-      summary: `Electrical machine analysis and design support for the lifetime extension of ageing hydro-generators.`,
-      details: `Lifetime extension of ageing hydroelectric generators. Contributions included the conversion from diamond coils to Roebel bars, including slot number and geometry updates, and an efficiency improvement of 0.2%, corresponding to a 100 kW loss reduction.`,
+      title: `EGEN – Design and Manufacturing of a 44 MVA Hydroelectric Generator`,
+      summary: `Electrical machine design for rewinding a 44 MVA hydro-generator, extending the life of a 70+ year old hydroelectric power plant.`,
+      details: `Design and manufacturing of a 44 MVA hydroelectric generator as part of the refurbishment of a 70+ year old hydroelectric power plant. Contributions included the conversion from diamond coils to Roebel bars, including slot number and geometry updates, rewinding design considering vibrational forces, and an efficiency improvement of 0.2%, corresponding to a 100 kW loss reduction.`,
       partner: {
         name: `EUAS`,
         url: `https://www.euas.gov.tr/en-US`
@@ -123,6 +116,10 @@ export const projects: ProjectsType = {
           name: `International News`,
           url: `https://ukmagsoc.org/wp-content/uploads/2024/01/MagNews-3-2023-cover.jpg`
         }
+      ],
+      publications: [
+        `Rewinding of Old 44 MVA Hydro Generator Considering Vibrational Forces`,
+        `Winding Type Alternation of a Refurbished Old Generator`
       ],
       previewImage: `/images/hydro_generator_refurbishment.jpg`,
       icon: LuWaves,
@@ -177,6 +174,20 @@ export const projects: ProjectsType = {
           url: `https://www.youtube.com/watch?v=Ct7TuU8m9lY&ab_channel=arronlee33`
         }
       ],
+      publications: [
+        `Static Armature Shape Optimization for Electromagnetic Launchers Considering Specific Action`,
+        `Scaling Laws for Electromagnetic Launchers Considering Pulse Power Supply Limitations`,
+        `Eddy Brake Reaction at Bus Structures of Medium-Large Caliber Electromagnetic Launchers`,
+        `Scaling Laws for Electromagnetic Launchers Considering an Existing Pulse Power Supply`,
+        `Muzzle Voltage Experiments of the EMFY-3 Launcher`,
+        `Sensitivity Analysis for the Inductance Gradient of EMFY-3 Electromagnetic Launcher`,
+        `A Comparison of Velocity Skin Effect Modeling With 2-D Transient and 3-D Quasi-Transient Finite Element Methods`,
+        `Muzzle Voltage Characteristics of Railguns`,
+        `Electromagnetic Launcher Speed Control with a Multilevel Fast Triggering Time Algorithm (MFTTA)`,
+        `Transient Modeling Techniques for the Analysis of Electromagnetic Launchers`,
+        `A Hybrid Simulation Model for Electromagnetic Launchers Including the Transient Inductance and Electromotive Force`,
+        `Optimization of a Convex Rail Design for Electromagnetic Launchers`
+      ],
       previewImage: `/images/electromagnetic_launcher.jpg`,
       icon: LuRocket,
       featured: true
@@ -196,11 +207,9 @@ export const projects: ProjectsType = {
         `Python`,
         `TensorFlow`
       ],
-      links: [
-        {
-          name: `Paper (SEST 2020)`,
-          url: `https://doi.org/10.1109/SEST48500.2020.9203124`
-        }
+      links: [],
+      publications: [
+        `Solar Power Generation Analysis and Forecasting Real-World Data Using LSTM and Autoregressive CNN`
       ],
       previewImage: null,
       icon: LuChartLine,
