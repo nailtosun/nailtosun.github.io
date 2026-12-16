@@ -77,6 +77,6 @@ export const conferences = [
     end: `2020-09-09`,
     lat: 41.01,
     lon: 28.98,
-    note: `Held online`
+    note: `Online`
   }
 ];

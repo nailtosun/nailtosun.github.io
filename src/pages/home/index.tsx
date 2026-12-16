@@ -3,7 +3,6 @@ import { usePageTitle } from "@/hooks/use-pagetitle";
 import IntroductionSection from "./sections/introduction";
 import ExperienceSection from "./sections/experience";
 import PublicationsSection from "./sections/publications";
-import ConferencesSection from "./sections/conferences";
 import ProjectsSection from "./sections/projects";
 import SkillsSection from "./sections/skills";
 import AwardsSection from "./sections/awards";
@@ -19,7 +18,6 @@ const sectionComponents: Record<string, React.ComponentType<SectionProps>> = {
   Introduction: IntroductionSection,
   Experience: ExperienceSection,
   Publications: PublicationsSection,
-  Conferences: ConferencesSection,
   Projects: ProjectsSection,
   Skills: SkillsSection,
   Awards: AwardsSection,

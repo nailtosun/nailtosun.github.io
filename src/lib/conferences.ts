@@ -35,16 +35,24 @@ function parseDate(iso: string) {
   return { year, month: MONTHS[month - 1], day };
 }
 
-/** "2024-09-01" and "2024-09-04" → "1–4 Sep 2024" */
-export function formatDateRange(start: string, end: string): string {
+/**
+ * "2024-09-01" and "2024-09-04" → "1–4 Sep 2024", or "1–4 Sep" without the
+ * year (a range that crosses New Year always keeps both years).
+ */
+export function formatDateRange(
+  start: string,
+  end: string,
+  withYear = true,
+): string {
   const from = parseDate(start);
   const to = parseDate(end);
-  const last = `${to.day} ${to.month} ${to.year}`;
 
-  if (start === end) return last;
   if (from.year !== to.year) {
-    return `${from.day} ${from.month} ${from.year} – ${last}`;
+    return `${from.day} ${from.month} ${from.year} – ${to.day} ${to.month} ${to.year}`;
   }
+
+  const last = `${to.day} ${to.month}${withYear ? ` ${to.year}` : ""}`;
+  if (start === end) return last;
   if (from.month !== to.month) return `${from.day} ${from.month} – ${last}`;
   return `${from.day}–${last}`;
 }

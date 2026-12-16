@@ -8,23 +8,28 @@ import {
   TooltipProvider,
   TooltipTrigger,
 } from "@/components/ui/tooltip";
+import { ConferencePanel } from "@/components/conference-panel";
 
 import { profile } from "@/data/profile";
 import { interests } from "@/data/interests";
 import { scholarMetrics } from "@/data/scholarMetrics";
 
 export default function IntroductionSection() {
+  // stacked on phones (profile, biography, conferences); from `sm` up the
+  // conferences sit under the profile card, beside the biography
   return (
-    <div className="flex flex-col sm:flex-row items-center sm:items-start justify-center gap-8 md:gap-12 lg:gap-16">
+    <div className="flex flex-col items-center gap-8 sm:grid sm:grid-cols-[auto_minmax(16rem,65ch)] sm:grid-rows-[auto_1fr] sm:items-start sm:justify-center sm:gap-y-6 md:gap-x-12 lg:gap-x-16">
       <ProfileCard />
       <Biography />
+      {/* w-0 + min-w-full: as wide as the profile card, without widening it */}
+      <ConferencePanel className="w-full max-w-prose px-4 sm:col-start-1 sm:row-start-2 sm:w-0 sm:min-w-full sm:px-0" />
     </div>
   );
 }
 
 function ProfileCard() {
   return (
-    <div className="flex flex-col items-center gap-y-4 shrink-0">
+    <div className="flex flex-col items-center gap-y-4 shrink-0 sm:col-start-1 sm:row-start-1">
       <img
         src={profile.profileImage}
         alt={profile.name}
@@ -80,7 +85,7 @@ function ProfileCard() {
 
 function Biography() {
   return (
-    <div className="min-w-64 max-w-prose w-full px-4 sm:px-0">
+    <div className="min-w-64 max-w-prose w-full px-4 sm:px-0 sm:col-start-2 sm:row-start-1 sm:row-span-2">
       <div className="text-2xl font-semibold mb-2">About Me</div>
       {profile.biography ? (
         <div

@@ -28,10 +28,12 @@ const TOOLTIP_PADDING_X = 24;
 const TOOLTIP_CHAR_WIDTH = 6.3; // average glyph width at text-xs
 /** Space between a marker's centre and its tooltip (px). */
 const TOOLTIP_GAP = 14;
-/** The tooltip may rise this far above the map, into the gap under the heading. */
+/** The tooltip may rise this far above the map (px), unless the caller says. */
 const TOOLTIP_TOP_OVERFLOW = 30;
 /** A marker within this distance of the tooltip counts as hidden by it (px). */
 const MARKER_RADIUS = 6;
+/** A pointer within this distance of a marker's centre is on that marker (px). */
+const HIT_RADIUS = 14;
 
 interface Point {
   x: number;
@@ -51,6 +53,7 @@ function placeTooltip(
   tooltipWidth: number,
   mapWidth: number,
   mapHeight: number,
+  topOverflow: number,
 ) {
   // top and bottom tooltips slide sideways to stay on the map
   const centerX =
@@ -82,7 +85,7 @@ function placeTooltip(
     const offMap =
       x < 0 ||
       x + tooltipWidth > mapWidth ||
-      y < -TOOLTIP_TOP_OVERFLOW ||
+      y < -topOverflow ||
       y + TOOLTIP_HEIGHT > mapHeight;
     const hidden = others.filter(
       (other) =>
@@ -141,6 +144,22 @@ function spreadPoints(points: Point[], minGap: number): Point[] {
   return spread;
 }
 
+/** Index of the marker nearest to `point` and within `HIT_RADIUS`, or -1. */
+function nearestMarker(markers: Point[], point: Point): number {
+  let nearest = -1;
+  let shortest = HIT_RADIUS;
+
+  markers.forEach((marker, index) => {
+    const distance = Math.hypot(marker.x - point.x, marker.y - point.y);
+    if (distance <= shortest) {
+      nearest = index;
+      shortest = distance;
+    }
+  });
+
+  return nearest;
+}
+
 /**
  * World map with one marker per conference. Hovering, focusing or tapping a
  * marker makes it the active one (`onActiveChange`), which shows its details.
@@ -149,14 +168,19 @@ export function ConferenceMap({
   conferences,
   active,
   onActiveChange,
+  tooltipTopOverflow = TOOLTIP_TOP_OVERFLOW,
 }: {
   conferences: Conference[];
   /** `name` of the highlighted conference, if any. */
   active: string | null;
   onActiveChange: (name: string | null) => void;
+  /** How far the tooltip may rise above the map (px), over what is there. */
+  tooltipTopOverflow?: number;
 }) {
   const containerRef = useRef<HTMLDivElement>(null);
   const [width, setWidth] = useState(0);
+  // conference under the mouse, so moving over the map reports changes only
+  const hoveredRef = useRef<string | null>(null);
 
   // markers keep a fixed pixel size, so their layout follows the rendered width
   useEffect(() => {
@@ -188,13 +212,42 @@ export function ConferenceMap({
     (conference) => conference.name === active,
   );
 
+  // The pointer picks the nearest marker, so two cities a few pixels apart
+  // (Newcastle and Birmingham on a small map) can each be reached.
+  const conferenceAt = (event: { clientX: number; clientY: number }) => {
+    const box = containerRef.current?.getBoundingClientRect();
+    if (!box) return null;
+
+    const index = nearestMarker(markers, {
+      x: event.clientX - box.left,
+      y: event.clientY - box.top,
+    });
+    return index >= 0 ? conferences[index].name : null;
+  };
+
+  const setHovered = (name: string | null) => {
+    if (name === hoveredRef.current) return;
+    hoveredRef.current = name;
+    onActiveChange(name);
+  };
+
   return (
     <div
       ref={containerRef}
       role="group"
       aria-label="World map of conferences"
-      className="relative w-full"
-      onClick={() => onActiveChange(null)}
+      className={cn(
+        "relative w-full",
+        activeIndex >= 0 && "cursor-pointer",
+      )}
+      onPointerMove={(event) => {
+        if (event.pointerType !== "touch") setHovered(conferenceAt(event));
+      }}
+      onPointerLeave={(event) => {
+        if (event.pointerType !== "touch") setHovered(null);
+      }}
+      // a tap or click on a marker selects it, anywhere else clears it
+      onClick={(event) => onActiveChange(conferenceAt(event))}
     >
       <svg
         viewBox={`0 0 ${WORLD_MAP_WIDTH} ${WORLD_MAP_HEIGHT}`}
@@ -214,6 +267,8 @@ export function ConferenceMap({
           const dates = formatDateRange(conference.start, conference.end);
 
           return (
+            // Reached with the keyboard and assistive technology; the pointer
+            // goes through to the map, which picks the nearest marker.
             <button
               key={conference.name}
               type="button"
@@ -221,18 +276,10 @@ export function ConferenceMap({
                 conference.note ? ` (${conference.note})` : ""
               }`}
               className={cn(
-                "absolute grid size-6 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full cursor-pointer outline-hidden focus-visible:ring-2 focus-visible:ring-ring",
+                "absolute grid size-6 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full pointer-events-none outline-hidden focus-visible:ring-2 focus-visible:ring-ring",
                 isActive && "z-10",
               )}
               style={{ left: markers[index].x, top: markers[index].y }}
-              onPointerEnter={(event) => {
-                if (event.pointerType !== "touch") {
-                  onActiveChange(conference.name);
-                }
-              }}
-              onPointerLeave={(event) => {
-                if (event.pointerType !== "touch") onActiveChange(null);
-              }}
               onFocus={() => onActiveChange(conference.name)}
               onBlur={() => onActiveChange(null)}
               onClick={(event) => {
@@ -258,6 +305,7 @@ export function ConferenceMap({
           anchor={markers[activeIndex]}
           others={markers.filter((_, index) => index !== activeIndex)}
           mapWidth={width}
+          topOverflow={tooltipTopOverflow}
         />
       )}
     </div>
@@ -270,11 +318,13 @@ function MapTooltip({
   anchor,
   others,
   mapWidth,
+  topOverflow,
 }: {
   conference: Conference;
   anchor: Point;
   others: Point[];
   mapWidth: number;
+  topOverflow: number;
 }) {
   const lines = [
     conference.name,
@@ -296,6 +346,7 @@ function MapTooltip({
     tooltipWidth,
     mapWidth,
     mapHeight,
+    topOverflow,
   );
 
   const position = {

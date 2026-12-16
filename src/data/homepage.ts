@@ -16,11 +16,6 @@ export const homepage = {
       enabled: true
     },
     {
-      name: `Conferences`,
-      variant: `default`,
-      enabled: true
-    },
-    {
       name: `Projects`,
       variant: `default`,
       enabled: true

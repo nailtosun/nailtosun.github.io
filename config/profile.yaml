@@ -274,13 +274,13 @@ awards:
     link: null
 
 # =====================================================
-# 🌍 Conferences (marked on the world map on the homepage)
+# 🌍 Conferences (world map under the profile card on the homepage)
 #   - `name`: short name shown on the map and in the list under it.
 #   - `city` / `country`: where it was held.
 #   - `start` / `end`: dates as "YYYY-MM-DD" (keep the quotes).
 #   - `lat` / `lon`: the city's coordinates in decimal degrees
 #       (south and west are negative).
-#   - `note`: optional short remark (e.g. "Held online"), or null.
+#   - `note`: optional one-word remark shown after the place (e.g. "Online"), or null.
 # To drop a conference from the map, delete its block.
 # =====================================================
 
@@ -355,7 +355,7 @@ conferences:
     end: "2020-09-09"
     lat: 41.01
     lon: 28.98
-    note: "Held online"
+    note: "Online"
 
 # =====================================================
 # 📚 Selected Graduate Courses (grouped by `category`)
