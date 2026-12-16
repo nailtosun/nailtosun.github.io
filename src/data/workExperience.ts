@@ -1,6 +1,6 @@
 export const workExperience = [
   {
-    title: `Researcher, EPSRC Advanced Integrated Motor Drive Technologies Project`,
+    title: `Researcher, EPSRC AIMD Project`,
     company: `Newcastle University`,
     years: `Apr 2026 - Present`,
     logo: `/images/newcastle_logo.svg`
@@ -24,7 +24,7 @@ export const workExperience = [
     logo: `/images/newcastle_logo.svg`
   },
   {
-    title: `Researcher, Refurbishment of a Hydroelectric Power Plant`,
+    title: `Researcher, Hydroelectric Power Plant Refurbishment`,
     company: `Middle East Technical University / EUAS`,
     years: `Sep 2021 - Sep 2023`,
     logo: `/images/metu_logo.svg`
@@ -36,7 +36,7 @@ export const workExperience = [
     logo: `/images/metu_logo.svg`
   },
   {
-    title: `Research Engineer, Design and Analysis of 10 MJ Electromagnetic Launchers`,
+    title: `Research Engineer, 10 MJ Electromagnetic Launchers`,
     company: `METU PowerLab / ASELSAN`,
     years: `Sep 2019 - Sep 2022`,
     logo: `/images/metu_logo.svg`

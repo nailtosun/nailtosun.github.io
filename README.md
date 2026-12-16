@@ -10,7 +10,7 @@ All content lives in YAML files under [`config/`](config). Edit them, commit, an
 
 | File | What it controls |
 | --- | --- |
-| [`config/profile.yaml`](config/profile.yaml) | Name, photo, links, biography, research interests, Google Scholar metrics, education, work experience, skills, awards, courses |
+| [`config/profile.yaml`](config/profile.yaml) | Name, photo, links, biography, research interests, Google Scholar metrics, education, work experience, skills, awards, conferences (homepage map), courses |
 | [`config/publications.yaml`](config/publications.yaml) | Publication list (`featured: true` → shown on the homepage) |
 | [`config/projects.yaml`](config/projects.yaml) | Research / industrial projects (`featured: true` → shown on the homepage) |
 | [`config/homepage.yaml`](config/homepage.yaml) | Order and visibility of homepage sections |

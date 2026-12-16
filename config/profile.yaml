@@ -62,13 +62,13 @@ profile:
 
   # you can use HTML syntax here (e.g. <br/>, <a>, <strong>, ...)
   biography: |
-    I am an electrical drives and power electronics researcher at <strong>Newcastle University</strong>, with experience from grid-scale generators (<a href="https://ieeexplore.ieee.org/document/10110941" target="_blank" rel="noopener noreferrer">&gt;10 MW</a>) to <a href="https://ieeexplore.ieee.org/abstract/document/10700390" target="_blank" rel="noopener noreferrer">ultra-high-speed miniature electrical machines</a> (100 W, 100 krpm) and <a href="https://www.defenceturkey.com/en/content/muzzle-energy-record-from-tufan-electromagnetic-railgun-system-3845" target="_blank" rel="noopener noreferrer">pulsed-power electromagnetic launchers</a>.
+    I am an electrical drives and power electronics researcher at <strong>Newcastle University</strong>, working from grid-scale generators (<a href="https://ieeexplore.ieee.org/document/10110941" target="_blank" rel="noopener noreferrer">&gt;10 MW</a>) to <a href="https://ieeexplore.ieee.org/abstract/document/10700390" target="_blank" rel="noopener noreferrer">ultra-high-speed miniature machines</a> (100 W, 100 krpm) and <a href="https://www.defenceturkey.com/en/content/muzzle-energy-record-from-tufan-electromagnetic-railgun-system-3845" target="_blank" rel="noopener noreferrer">pulsed-power electromagnetic launchers</a>.
     <div class="my-2"></div>
-    My PhD thesis in the <a href="https://research.ncl.ac.uk/electric-propulsion/" target="_blank" rel="noopener noreferrer">Sustainable Electrical Propulsion CDT</a>, in partnership with <strong>Dyson</strong>, is <em>Current Source Inverters for Ultra-High Speed Electrical Machines</em>. I have designed and experimentally tested gallium nitride (GaN)- and bidirectional GaN (BiGaN)-based CSI prototypes, including work with first engineering samples of BiGaN devices, as well as sensorless motor-drive algorithms and modulation methods for high-speed motor drives. This work includes a xxx krpm sensorless drive that broke the world record for the <em>n</em>&radic;<em>P</em> metric and the world's first BiGaN-based high-speed motor drive.
+    My PhD in the <a href="https://research.ncl.ac.uk/electric-propulsion/" target="_blank" rel="noopener noreferrer">Sustainable Electrical Propulsion CDT</a>, with <strong>Dyson</strong>, is on <em>Current Source Inverters for Ultra-High Speed Electrical Machines</em>. I designed and tested GaN and bidirectional GaN (BiGaN) current source inverter prototypes with sensorless control and modulation methods, including a xxx krpm sensorless drive that set the <em>n</em>&radic;<em>P</em> world record and the world's first BiGaN-based high-speed motor drive.
     <div class="my-2"></div>
-    I currently work on the EPSRC <a href="https://www.aimd.ac.uk/" target="_blank" rel="noopener noreferrer">Advanced Integrated Motor Drive Technologies</a> project and the DIRECT project on dynamically reconfigurable power converters for net-zero distribution systems. Before Newcastle, I was a research engineer at <a href="https://odtu.github.io/" target="_blank" rel="noopener noreferrer">METU PowerLab</a>, working on 10 MJ electromagnetic launchers, hydro-generator refurbishment, and PV converter design.
+    I now work on the EPSRC <a href="https://www.aimd.ac.uk/" target="_blank" rel="noopener noreferrer">Advanced Integrated Motor Drive Technologies</a> project and the DIRECT project on reconfigurable power converters for net-zero distribution systems. Before Newcastle, I was a research engineer at <a href="https://odtu.github.io/" target="_blank" rel="noopener noreferrer">METU PowerLab</a>, working on 10 MJ electromagnetic launchers, hydro-generator refurbishment and PV converters.
     <div class="my-2"></div>
-    Email is the best way to <a href="mailto:n.tosun2@newcastle.ac.uk">reach me</a> for research collaborations, publications, and project enquiries.
+    Email is the best way to <a href="mailto:n.tosun2@newcastle.ac.uk">reach me</a>.
 
 # =====================================================
 # 🔬 Research Interests (shown as tags under the biography)
@@ -128,7 +128,7 @@ education:
 # =====================================================
 
 workExperience:
-  - title: "Researcher, EPSRC Advanced Integrated Motor Drive Technologies Project"
+  - title: "Researcher, EPSRC AIMD Project"
     company: "Newcastle University"
     years: "Apr 2026 - Present"
     logo: "/images/newcastle_logo.svg"
@@ -148,7 +148,7 @@ workExperience:
     years: "Sep 2022 - Present"
     logo: "/images/newcastle_logo.svg"
 
-  - title: "Researcher, Refurbishment of a Hydroelectric Power Plant"
+  - title: "Researcher, Hydroelectric Power Plant Refurbishment"
     company: "Middle East Technical University / EUAS"
     years: "Sep 2021 - Sep 2023"
     logo: "/images/metu_logo.svg"
@@ -158,7 +158,7 @@ workExperience:
     years: "Sep 2021 - Sep 2022"
     logo: "/images/metu_logo.svg"
 
-  - title: "Research Engineer, Design and Analysis of 10 MJ Electromagnetic Launchers"
+  - title: "Research Engineer, 10 MJ Electromagnetic Launchers"
     company: "METU PowerLab / ASELSAN"
     years: "Sep 2019 - Sep 2022"
     logo: "/images/metu_logo.svg"
@@ -258,20 +258,104 @@ awards:
   - title: "Alessandro Costabeber Best Student Paper Award"
     organization: "WEMDCD Conference Committee / UK Magnetic Society"
     date: "Apr 2023"
-    description: "Presented to up to three student papers for outstanding technical contribution and competence displayed in a poster session at WEMDCD."
+    description: "Awarded to up to three student papers for outstanding technical contribution in a WEMDCD poster session."
     link: null
 
   - title: "Highlighted Paper: Optimization of a Convex Rail Design for Electromagnetic Launchers"
     organization: "IEEE Transactions on Plasma Science Editorial Committee / IEEE"
     date: "2021"
-    description: "Selected by the Editor-in-Chief as likely to be of great interest to the community and made freely available."
+    description: "Selected by the Editor-in-Chief as of great interest to the community and made freely available."
     link: "https://doi.org/10.1109/TPS.2020.2993785"
 
   - title: "People's Choice Award"
     organization: "Middle East Technical University, METU EE STAR '19"
     date: "2019"
-    description: "Poster: Solar Power Generation Analysis and Forecasting on Real World Data Using LSTM and Auto-regressive CNN."
+    description: "Poster on solar power forecasting with LSTM and autoregressive CNN models."
     link: null
+
+# =====================================================
+# 🌍 Conferences (marked on the world map on the homepage)
+#   - `name`: short name shown on the map and in the list under it.
+#   - `city` / `country`: where it was held.
+#   - `start` / `end`: dates as "YYYY-MM-DD" (keep the quotes).
+#   - `lat` / `lon`: the city's coordinates in decimal degrees
+#       (south and west are negative).
+#   - `note`: optional short remark (e.g. "Held online"), or null.
+# To drop a conference from the map, delete its block.
+# =====================================================
+
+conferences:
+  - name: "ECCE 2026"
+    city: "Vancouver"
+    country: "Canada"
+    start: "2026-10-04"
+    end: "2026-10-08"
+    lat: 49.28
+    lon: -123.12
+    note: null
+
+  - name: "ICEM 2026"
+    city: "Funchal"
+    country: "Portugal"
+    start: "2026-09-06"
+    end: "2026-09-09"
+    lat: 32.65
+    lon: -16.91
+    note: null
+
+  - name: "ECCE Europe 2025"
+    city: "Birmingham"
+    country: "UK"
+    start: "2025-09-01"
+    end: "2025-09-04"
+    lat: 52.49
+    lon: -1.89
+    note: null
+
+  - name: "ICEM 2024"
+    city: "Torino"
+    country: "Italy"
+    start: "2024-09-01"
+    end: "2024-09-04"
+    lat: 45.07
+    lon: 7.69
+    note: null
+
+  - name: "PPC 2023"
+    city: "San Antonio"
+    country: "USA"
+    start: "2023-06-25"
+    end: "2023-06-29"
+    lat: 29.42
+    lon: -98.49
+    note: null
+
+  - name: "WEMDCD 2023"
+    city: "Newcastle upon Tyne"
+    country: "UK"
+    start: "2023-04-13"
+    end: "2023-04-14"
+    lat: 54.98
+    lon: -1.62
+    note: null
+
+  - name: "PPC 2021"
+    city: "Denver"
+    country: "USA"
+    start: "2021-12-12"
+    end: "2021-12-16"
+    lat: 39.74
+    lon: -104.99
+    note: null
+
+  - name: "SEST 2020"
+    city: "Istanbul"
+    country: "Turkey"
+    start: "2020-09-07"
+    end: "2020-09-09"
+    lat: 41.01
+    lon: 28.98
+    note: "Held online"
 
 # =====================================================
 # 📚 Selected Graduate Courses (grouped by `category`)

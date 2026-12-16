@@ -75,8 +75,8 @@ export default function SkillsSection() {
           <Separator className="hidden sm:block my-4" />
 
           <p className="hidden sm:block text-sm leading-relaxed text-muted-foreground">
-            Tools and techniques I use across machine design, power electronics
-            and motor-drive research.
+            Tools I use across machine design, power electronics and
+            motor-drive research.
           </p>
         </div>
 
