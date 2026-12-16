@@ -42,6 +42,7 @@ export const projectsFeatured = {
       ],
       links: [],
       publications: [
+        `A BiGaN CSI Drive with Modular Construction for a High-speed Motor`,
         `Utilizing Integrated GaN Half Bridges for an Integrated Single-Stage Current-Source Inverter Motor Drive`,
         `High-Performance Sensorless Control for High-Speed PMSM with Current Source Inverters`
       ],

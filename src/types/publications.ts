@@ -1,4 +1,4 @@
-export type PublicationKind = "journal" | "conference" | "thesis";
+export type PublicationKind = "journal" | "conference" | "preprint" | "thesis";
 
 export interface Publication {
   title: string;

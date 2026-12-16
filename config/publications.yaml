@@ -11,7 +11,7 @@
 #   - `authors`: List of authors as a single string, separated by commas.
 #   - `year`: Publication year.
 #   - `venue`: Conference or journal name (plus volume / pages).
-#   - `type`: journal | conference | thesis (used by the filter on the Publications page).
+#   - `type`: journal | conference | preprint | thesis (used by the filter on the Publications page).
 #   - `link`: URL to the paper (DOI, PDF, etc.), or null.
 #   - `note`: Optional short status/highlight (e.g. "Submitted", "Highlighted Paper"), or null.
 #   - `citations`: Citation count (Google Scholar), or null.
@@ -25,6 +25,16 @@ publications:
 
   items:
     # ---------------- 2026 ----------------
+    - title: "A BiGaN CSI Drive with Modular Construction for a High-speed Motor"
+      authors: "D. Molligoda, N. Tosun, X. Deng, B. C. Mecrow"
+      year: 2026
+      venue: "arXiv preprint · arXiv:2612.20595"
+      type: "preprint"
+      link: "https://arxiv.org/abs/2612.20595"
+      note: null
+      citations: 0
+      featured: true
+
     - title: "Utilizing Integrated GaN Half Bridges for an Integrated Single-Stage Current-Source Inverter Motor Drive"
       authors: "N. Tosun, D. Molligoda, X. Deng, B. C. Mecrow"
       year: 2026
@@ -32,7 +42,7 @@ publications:
       type: "journal"
       link: "https://doi.org/10.1109/JESTPE.2026.3692437"
       note: null
-      citations: 0
+      citations: 1
       featured: true
 
     - title: "High-Performance Sensorless Control for High-Speed PMSM with Current Source Inverters"
@@ -63,7 +73,7 @@ publications:
       type: "journal"
       link: "https://doi.org/10.1109/TPS.2025.3619078"
       note: null
-      citations: 1
+      citations: 3
       featured: true
 
     - title: "Scaling Laws for Electromagnetic Launchers Considering Pulse Power Supply Limitations"
@@ -197,7 +207,7 @@ publications:
       type: "thesis"
       link: "https://open.metu.edu.tr/handle/11511/93126"
       note: null
-      citations: 3
+      citations: 5
       featured: false
 
     # ---------------- 2020 ----------------
@@ -228,5 +238,5 @@ publications:
       type: "conference"
       link: "https://doi.org/10.1109/SEST48500.2020.9203124"
       note: null
-      citations: 16
+      citations: 17
       featured: false

@@ -2,6 +2,16 @@ export const publicationsFeatured = {
   authorName: `N. Tosun`,
   items: [
     {
+      title: `A BiGaN CSI Drive with Modular Construction for a High-speed Motor`,
+      authors: `D. Molligoda, N. Tosun, X. Deng, B. C. Mecrow`,
+      year: 2026,
+      venue: `arXiv preprint · arXiv:2612.20595`,
+      type: `preprint`,
+      link: `https://arxiv.org/abs/2612.20595`,
+      note: null,
+      citations: 0
+    },
+    {
       title: `Utilizing Integrated GaN Half Bridges for an Integrated Single-Stage Current-Source Inverter Motor Drive`,
       authors: `N. Tosun, D. Molligoda, X. Deng, B. C. Mecrow`,
       year: 2026,
@@ -9,7 +19,7 @@ export const publicationsFeatured = {
       type: `journal`,
       link: `https://doi.org/10.1109/JESTPE.2026.3692437`,
       note: null,
-      citations: 0
+      citations: 1
     },
     {
       title: `High-Performance Sensorless Control for High-Speed PMSM with Current Source Inverters`,
@@ -39,7 +49,7 @@ export const publicationsFeatured = {
       type: `journal`,
       link: `https://doi.org/10.1109/TPS.2025.3619078`,
       note: null,
-      citations: 1
+      citations: 3
     },
     {
       title: `Scaling Laws for Electromagnetic Launchers Considering Pulse Power Supply Limitations`,

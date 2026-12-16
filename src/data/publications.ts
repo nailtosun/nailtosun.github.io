@@ -4,6 +4,17 @@ export const publications: PublicationsType = {
   authorName: `N. Tosun`,
   items: [
     {
+      title: `A BiGaN CSI Drive with Modular Construction for a High-speed Motor`,
+      authors: `D. Molligoda, N. Tosun, X. Deng, B. C. Mecrow`,
+      year: 2026,
+      venue: `arXiv preprint · arXiv:2612.20595`,
+      type: `preprint`,
+      link: `https://arxiv.org/abs/2612.20595`,
+      note: null,
+      citations: 0,
+      featured: true
+    },
+    {
       title: `Utilizing Integrated GaN Half Bridges for an Integrated Single-Stage Current-Source Inverter Motor Drive`,
       authors: `N. Tosun, D. Molligoda, X. Deng, B. C. Mecrow`,
       year: 2026,
@@ -11,7 +22,7 @@ export const publications: PublicationsType = {
       type: `journal`,
       link: `https://doi.org/10.1109/JESTPE.2026.3692437`,
       note: null,
-      citations: 0,
+      citations: 1,
       featured: true
     },
     {
@@ -44,7 +55,7 @@ export const publications: PublicationsType = {
       type: `journal`,
       link: `https://doi.org/10.1109/TPS.2025.3619078`,
       note: null,
-      citations: 1,
+      citations: 3,
       featured: true
     },
     {
@@ -187,7 +198,7 @@ export const publications: PublicationsType = {
       type: `thesis`,
       link: `https://open.metu.edu.tr/handle/11511/93126`,
       note: null,
-      citations: 3,
+      citations: 5,
       featured: false
     },
     {
@@ -220,7 +231,7 @@ export const publications: PublicationsType = {
       type: `conference`,
       link: `https://doi.org/10.1109/SEST48500.2020.9203124`,
       note: null,
-      citations: 16,
+      citations: 17,
       featured: false
     }
   ]
